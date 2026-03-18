@@ -1,0 +1,1435 @@
+{
+    "description": "DO NOT DELETE THIS FILE. This file is used to keep track of which files have been synced in the most recent deployment. If you delete this file a resync will need to be done (which can take a while) - read more: https://github.com/SamKirkland/FTP-Deploy-Action",
+    "version": "1.0.0",
+    "generatedTime": 1743077592332,
+    "data": [
+        {
+            "type": "file",
+            "name": ".editorconfig",
+            "size": 258,
+            "hash": "d9a5756ca5adea55000be0ee4f5af68946e3554c986981b7f8e35e7acaad28fa"
+        },
+        {
+            "type": "file",
+            "name": ".env.example",
+            "size": 1091,
+            "hash": "f267e9999b415fc3e6ebced15725f5d3342cd20fc6e5e777ca7dd57f08493512"
+        },
+        {
+            "type": "file",
+            "name": "README.md",
+            "size": 4109,
+            "hash": "44b83afe2178ca6fd420f84d447de3b1dab72b996804c3ff719bdf68c265147f"
+        },
+        {
+            "type": "folder",
+            "name": "app"
+        },
+        {
+            "type": "file",
+            "name": "artisan",
+            "size": 350,
+            "hash": "e313db8b935d646e728aef4402df1dd5345760268139449f13e98d9a294a9d97"
+        },
+        {
+            "type": "folder",
+            "name": "bootstrap"
+        },
+        {
+            "type": "file",
+            "name": "composer.json",
+            "size": 2305,
+            "hash": "040602fd84661d2d99a6e5163a0729135e8c0989cdfa8ad62ee9fdba998c6f8b"
+        },
+        {
+            "type": "file",
+            "name": "composer.lock",
+            "size": 331928,
+            "hash": "21f932c8bec68a56fa241da1bc7f5f62f2b8fcf421ba1c4ffec94f7406d78f5c"
+        },
+        {
+            "type": "folder",
+            "name": "config"
+        },
+        {
+            "type": "folder",
+            "name": "database"
+        },
+        {
+            "type": "file",
+            "name": "package-lock.json",
+            "size": 118025,
+            "hash": "e5181613e9a96af15bef51a90f8f8badc9c5ac3b20ef4d86011c467c7c06fd26"
+        },
+        {
+            "type": "file",
+            "name": "package.json",
+            "size": 382,
+            "hash": "cd0fe81ac99785fd077cea86aedfa478c36a0648106dc83a011d5fdc7193fb45"
+        },
+        {
+            "type": "file",
+            "name": "phpunit.xml",
+            "size": 1191,
+            "hash": "e232db04f03301e1a45a4d7e2ef8309e61d116965a7babaa4a952ceac8dd4fce"
+        },
+        {
+            "type": "file",
+            "name": "postcss.config.js",
+            "size": 93,
+            "hash": "c713dcb623f3a959b28f6e7f724440660f890288c7b796d8c9ce42372ee7f36b"
+        },
+        {
+            "type": "folder",
+            "name": "public"
+        },
+        {
+            "type": "folder",
+            "name": "resources"
+        },
+        {
+            "type": "folder",
+            "name": "routes"
+        },
+        {
+            "type": "folder",
+            "name": "storage"
+        },
+        {
+            "type": "file",
+            "name": "tailwind.config.js",
+            "size": 1169,
+            "hash": "d835727982a8d0713184c141c9a83bdc1f199157d2282f5422248bb2d625b390"
+        },
+        {
+            "type": "folder",
+            "name": "tests"
+        },
+        {
+            "type": "file",
+            "name": "vite.config.js",
+            "size": 263,
+            "hash": "b79dffc57362f908a5f6a451c4c4bc1543a7f43b596300691f754f5c8b320312"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http"
+        },
+        {
+            "type": "folder",
+            "name": "app/Mail"
+        },
+        {
+            "type": "folder",
+            "name": "app/Models"
+        },
+        {
+            "type": "folder",
+            "name": "app/Providers"
+        },
+        {
+            "type": "folder",
+            "name": "app/View"
+        },
+        {
+            "type": "file",
+            "name": "app/helpers.php",
+            "size": 402,
+            "hash": "be8ded5439f702a42164de7e0c7c7def09d67bed310cb975a6502c701cced184"
+        },
+        {
+            "type": "file",
+            "name": "bootstrap/app.php",
+            "size": 513,
+            "hash": "bba9ff06394e0df3dc993a33d0dacc60fcbfc169266abf6a4b230aa33892571a"
+        },
+        {
+            "type": "folder",
+            "name": "bootstrap/cache"
+        },
+        {
+            "type": "file",
+            "name": "bootstrap/providers.php",
+            "size": 64,
+            "hash": "2ef405f988a6ef3f5222bfbdd89352a6ad7b2e9e21aa25e236ac5dff58358953"
+        },
+        {
+            "type": "file",
+            "name": "config/app.php",
+            "size": 4284,
+            "hash": "5a44387ebeedf16d775122372f5709e2fd76e5bf50f3d36708554721001c82f9"
+        },
+        {
+            "type": "file",
+            "name": "config/auth.php",
+            "size": 4029,
+            "hash": "d5bd78db15ec31df30248bb56dff53d385d7826d9ab0cfb2846dc6ce06d531c0"
+        },
+        {
+            "type": "file",
+            "name": "config/cache.php",
+            "size": 3476,
+            "hash": "dc3a64749bc19946ba6a054be0b67ae8c450c9401799cb176ac0a0b8d4756664"
+        },
+        {
+            "type": "file",
+            "name": "config/database.php",
+            "size": 6198,
+            "hash": "d9f563cf6d380ec017ae3166efb3fe5e24c183dc5d1e3143c26a2ad1203af18a"
+        },
+        {
+            "type": "file",
+            "name": "config/filesystems.php",
+            "size": 2500,
+            "hash": "46b977d9555ed617aa0d42055a0c76a34c9d16c63ee634ff6683bc95712c9317"
+        },
+        {
+            "type": "file",
+            "name": "config/logging.php",
+            "size": 4310,
+            "hash": "6e0885a09b96f9e3e9ccfae9e536da3c33dbd53a7710a518c05ac0f2b6808fb8"
+        },
+        {
+            "type": "file",
+            "name": "config/mail.php",
+            "size": 3539,
+            "hash": "433acc0d5342a074b32e44b3d7ffba153c3eaf292a5a2fc94d7cb6ee0addb147"
+        },
+        {
+            "type": "file",
+            "name": "config/queue.php",
+            "size": 3824,
+            "hash": "a185a3e86b65db26938204f4f50cf0c0ca99974e9926b9cdcef6b7743feea482"
+        },
+        {
+            "type": "file",
+            "name": "config/services.php",
+            "size": 1035,
+            "hash": "2226be3fa0e560fc8cd628f3e8f50fcd78639a24375f5e931d0c656eaf1d4ce8"
+        },
+        {
+            "type": "file",
+            "name": "config/session.php",
+            "size": 7858,
+            "hash": "c7f637c49f3e61d5488a11653b06a6b5a8a73b335d1dadbd84666be5ec4f6de6"
+        },
+        {
+            "type": "folder",
+            "name": "database/factories"
+        },
+        {
+            "type": "folder",
+            "name": "database/migrations"
+        },
+        {
+            "type": "folder",
+            "name": "database/seeders"
+        },
+        {
+            "type": "file",
+            "name": "public/.htaccess",
+            "size": 740,
+            "hash": "b7e379c77639fd56144947dbae84c84eb466d9c686ea81f2f013ae85421da923"
+        },
+        {
+            "type": "file",
+            "name": "public/favicon.ico",
+            "size": 0,
+            "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+            "type": "folder",
+            "name": "public/images"
+        },
+        {
+            "type": "file",
+            "name": "public/index.php",
+            "size": 468,
+            "hash": "8e8554cc123b541ff4abb247fb40fc93aa42877376c1296f3cf8106350c52e8b"
+        },
+        {
+            "type": "file",
+            "name": "public/robots.txt",
+            "size": 24,
+            "hash": "e5c4b84484ee4216e9373be99380320c25dd94805f99f0a805846f087636553f"
+        },
+        {
+            "type": "folder",
+            "name": "resources/css"
+        },
+        {
+            "type": "folder",
+            "name": "resources/js"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views"
+        },
+        {
+            "type": "file",
+            "name": "routes/console.php",
+            "size": 210,
+            "hash": "9adccc33e7dd400683e434774077c7fdb2f299c5712cedf16a43fdf56f2850fa"
+        },
+        {
+            "type": "file",
+            "name": "routes/web.php",
+            "size": 12211,
+            "hash": "bb7a998ab9b5f591768761667aa7ab3b8bd1e186653b947b5c42f50589feaebf"
+        },
+        {
+            "type": "folder",
+            "name": "storage/app"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework"
+        },
+        {
+            "type": "folder",
+            "name": "storage/logs"
+        },
+        {
+            "type": "folder",
+            "name": "tests/Feature"
+        },
+        {
+            "type": "file",
+            "name": "tests/Pest.php",
+            "size": 1584,
+            "hash": "198632917ab7761af28a3cecce6492398d666ad6955cc67bf770f0f4c50bb3aa"
+        },
+        {
+            "type": "file",
+            "name": "tests/TestCase.php",
+            "size": 142,
+            "hash": "c7c209f5579c42647c1f7b2a79ac828e8b54ac62a98442045a6e94fa2c0d0ebc"
+        },
+        {
+            "type": "folder",
+            "name": "tests/Unit"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http/Controllers"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http/Middleware"
+        },
+        {
+            "type": "file",
+            "name": "app/Mail/VerifyUserMail.php",
+            "size": 1288,
+            "hash": "88d1cdb330ba7418514c0d07ce1d13cd74eceacecb19515f167ab5405af95029"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Banner.php",
+            "size": 504,
+            "hash": "301c7823e5b2ce74a194031c9c0dbb79ce45ba5e804c9575a2dbf48f24578c64"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Car.php",
+            "size": 1212,
+            "hash": "b047db8698b0822d5854dbc6c8270f972732602f828a57c953786059416dbdb6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/CarCategory.php",
+            "size": 428,
+            "hash": "0944b30da9eb2e57cab1910ecf7554ecfa63999aa00370285eb1b8a9f89659d6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Car_Season.php",
+            "size": 527,
+            "hash": "8d34889b13343cccf61cbf48c994fedfcef3f156d9acfa01a02b70f4137072b6"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/CmsGroups.php",
+            "size": 371,
+            "hash": "b7da39599ae41b8b58efe46e812488a14328e23ff4f0a32c6a9a14db4bef7668"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/CmsInfo.php",
+            "size": 411,
+            "hash": "86425c202eb35431ef531012b0ca22769cb656853477a58941327d72086b5068"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/CmsMenu.php",
+            "size": 409,
+            "hash": "10a72d63e1254cf81c987d5c807b5b1840e1732b5f51d434618851dda346562f"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/CmsUploads.php",
+            "size": 495,
+            "hash": "7943bcb562632446b27ddfbde4f96f88940c68cf17cf3a072ee64f39056afce7"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Contact.php",
+            "size": 349,
+            "hash": "7adbd34d9c125e59a9cc11d825651745e2cad6a835dddd7e928c1115cb97b79e"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Discount.php",
+            "size": 134,
+            "hash": "4f5cd652e9b456d6ae0c4b1e8c42ccf5708b88f0852ff748b7039188ec63e6b1"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Features.php",
+            "size": 508,
+            "hash": "37f897cb690c45468ae04bfa4174d9d0ecb7fef4f7179c93fd9486c12db9920a"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Location.php",
+            "size": 204,
+            "hash": "5f4ab95c010277a2af7b4ef16dc10178ba146f647a5905bdf443855ce8af1fcf"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Reservation.php",
+            "size": 214,
+            "hash": "ea47889e7299e2612cf543b0b179f4b66e49cd143aa832dcaadede56fbc34616"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/SeasonRange.php",
+            "size": 414,
+            "hash": "bc62350ee2200c1a4e8e694cc3e1c63aed48eb1c66a1be212ef8cc6534909711"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Seasons.php",
+            "size": 672,
+            "hash": "d53fbb1c8ee0c1d367ff0025ecdab8472595a5f3380c800097d1e92be62f7b44"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/Setting.php",
+            "size": 187,
+            "hash": "d9997951f17e5b9304f15770d75a5c628fedbc824bf2f260fa4fdcb2c99e8962"
+        },
+        {
+            "type": "file",
+            "name": "app/Models/User.php",
+            "size": 1279,
+            "hash": "534fe2a1a35f889d03bf57806dc06a8e264eda1c0427d1734313735e2b17036d"
+        },
+        {
+            "type": "file",
+            "name": "app/Providers/AppServiceProvider.php",
+            "size": 717,
+            "hash": "b3226ad25efd9f9abb739def16f9730c6e4240319e4f54946e8c9e7395759aab"
+        },
+        {
+            "type": "folder",
+            "name": "app/View/Components"
+        },
+        {
+            "type": "file",
+            "name": "database/factories/UserFactory.php",
+            "size": 1075,
+            "hash": "05c4cfa8e4dc7ebe659c66717b30ea6970f62d732a1bbce32b55650cccc6aa8d"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/0001_01_01_000000_create_users_table.php",
+            "size": 1685,
+            "hash": "25558b276932111f123a85a7a15986814f61e6352b55445a5bc9070737a16f16"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/0001_01_01_000001_create_cache_table.php",
+            "size": 849,
+            "hash": "20f769d3c11748c1cc42c41cd3789b0b9b2cd0db44ee22d378addac3ff8aed4f"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/0001_01_01_000002_create_jobs_table.php",
+            "size": 1812,
+            "hash": "7c9c712adf4091c87bf2612f4d0dccdfa1df4501553e4ac068b83d7bd5462fa5"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_24_064326_create_car_categories_table.php",
+            "size": 953,
+            "hash": "459466b657ecb0e1850029710ec73ce2d34beb41078d03821476a7b59496256f"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_24_064504_create_features_table.php",
+            "size": 1093,
+            "hash": "c8f5183bc8a3cc079c507a39d3dd815b48087877884117353fb842bb5ebdea13"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_24_064511_create_cars_table.php",
+            "size": 1685,
+            "hash": "dd0ac4d023cab49fa8a5a844803a44090d29fe4e1f543e1d9dc00bb234e073a2"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_25_081109_create_car_feature_table.php",
+            "size": 697,
+            "hash": "ba943ead7291dfcef5cbc7f9730ef4337a659ca3278f24c576734589d8fd2982"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_27_101639_create_cars_cars_table.php",
+            "size": 709,
+            "hash": "db945cca8f79175e1da7041a5a025f870821b2b184aceb9865d43eed5b6f416e"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_27_130944_create_banners_table.php",
+            "size": 1018,
+            "hash": "eb7c0e75cbf6b8e781eb65ffd3a845e7578f40d96033f1e5da9013dab56703bc"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_28_132715_create_seasons_table.php",
+            "size": 641,
+            "hash": "17a439fe6e09e848d954e60323cf7d7265d423400e986c8b36a14c96bb3e844d"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_02_28_132842_create_season_ranges_table.php",
+            "size": 768,
+            "hash": "c6d77aa3a9927f8b854b1a2e93a7f0805939124023563fd87a6be6db5cae735c"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_08_101041_create_cars_seasons_table.php",
+            "size": 1020,
+            "hash": "6ac42482daca5f05a0ad58d3a423b1c5612acc068c4c8e34d8f60ab0c2170671"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_11_093122_create_cms_infos_table.php",
+            "size": 1398,
+            "hash": "74e07a1e2f98dfc4dc5bd872aeb8680a619bbfe7b4f9d573990ab52d72a9af0d"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_11_110750_create_locations_table.php",
+            "size": 1222,
+            "hash": "da8027ff7718a33a32bd99d1d1c3d71c58abea2441320e782497f5517db9f130"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_13_091532_create_cms_uploads_table.php",
+            "size": 1344,
+            "hash": "5d5bfff8a468d83c30539f039d79469c3c4e3c5fbd8b719ed03956544216562f"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_17_064649_create_contacts_table.php",
+            "size": 1219,
+            "hash": "de573116ac1689e2828d594df4943de74b79c440203df91f2eab36853c012ee1"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_17_113052_create_coupons_table.php",
+            "size": 2478,
+            "hash": "724a57176b7dbd434117e3d8c7597c54bdfd3fec1d44750cd9e846b99afced20"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_17_195730_create_bookings_table.php",
+            "size": 3515,
+            "hash": "1341d0b41d863666b89144bb18d7319589f3abae58c7a83e37d021778a9525a4"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_17_195736_create_discounts_table.php",
+            "size": 777,
+            "hash": "2980990ed159807c27dd31adfdd4da6b0fd3823ebd050df15de89f0bc66663fe"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_21_080811_create_cms_settings_table.php",
+            "size": 670,
+            "hash": "4a8f406c0a7dd472f7c7cd0870fec0f641ae5dd4cc672d9ffd4e0942dc2c27e9"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_21_113003_create_cms_menus_table.php",
+            "size": 1182,
+            "hash": "1b3b1d0c46f11372910a24d5123905ed35022816b705110c5fe298c350c3847e"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_24_080349_create_cms_groups_table.php",
+            "size": 667,
+            "hash": "e5381bb9d6458d02ec962292a3bdbfbc0688abbe538253d9237dd32ac1b48158"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_24_084027_create_cms_groups_users_table.php",
+            "size": 861,
+            "hash": "6027434a1d0b0438936aa4b1900e08b8f3b1d64cf3192c0120cdbb02afc1dc87"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_26_112556_create_bookings_features_table.php",
+            "size": 985,
+            "hash": "625087453710b0febf1fb6c53ea4fd2197f72809d3112c4e52f2d0b9af9ed2c2"
+        },
+        {
+            "type": "file",
+            "name": "database/migrations/2025_03_26_113708_create_coupons_features_table.php",
+            "size": 965,
+            "hash": "0a1feabf826ee68be383213b4b0aa9faebe5474c8889447da59965932685fccb"
+        },
+        {
+            "type": "file",
+            "name": "database/seeders/DatabaseSeeder.php",
+            "size": 456,
+            "hash": "03b392bf45ef0e52d2fa3dba22e33f8c1a66f50e94546b1815b72d07b56ad9b6"
+        },
+        {
+            "type": "file",
+            "name": "database/seeders/GroupsTableSeeder.php",
+            "size": 653,
+            "hash": "63ad60f1836ccdf93f73608c72a1b130e0dc26c854d4859c3eaf01b520623a2a"
+        },
+        {
+            "type": "file",
+            "name": "database/seeders/UserSeeder.php",
+            "size": 485,
+            "hash": "0f5d8c34b65338a94b45da254caa22c7eb80a14fcb31a71676688f1fe0cc6de9"
+        },
+        {
+            "type": "file",
+            "name": "public/images/158_Assos.jpg",
+            "size": 1986,
+            "hash": "e0028aaa5963925d067f07e6733182ff30303dc93dce8e1c3c5ec114b4338dbb"
+        },
+        {
+            "type": "file",
+            "name": "public/images/160_Μυρτος.jpg",
+            "size": 2189,
+            "hash": "00ed057cc6db92edf2e6635c6eaad24765b87c5ee572d7fda34a8002ca68a4a5"
+        },
+        {
+            "type": "file",
+            "name": "public/images/167_Greekstones_-_Rent_a_car_Kefalonia_car_hire_.jpg",
+            "size": 1935,
+            "hash": "b7db63a8a3c2792f90b2b4e214eed5887e6a3aa6c733892db91ff2557a494cfd"
+        },
+        {
+            "type": "file",
+            "name": "public/images/172_Melissani2.jpeg",
+            "size": 2198,
+            "hash": "7ee6c2c78784350d3cf480e0f3b357362c5a2c079719ba7f0111a255a0851b41"
+        },
+        {
+            "type": "file",
+            "name": "public/images/194_vitara_1 (1).jpg",
+            "size": 1915,
+            "hash": "0e4f8497f010a7ccc5fecde682a3daaf7079b6065121b547fe5c4a97f9855fe2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/194_vitara_1.jpg",
+            "size": 1915,
+            "hash": "0e4f8497f010a7ccc5fecde682a3daaf7079b6065121b547fe5c4a97f9855fe2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/67_slide03.jpg",
+            "size": 178705,
+            "hash": "c429c41291dbfe64c08413f6a56c3e4fdc30ead288a23795e74cef31fc99c4f7"
+        },
+        {
+            "type": "file",
+            "name": "public/images/68_slide02.jpg",
+            "size": 184272,
+            "hash": "474d72d2460a191d844f723751710212675b8abd68d7843aba680f56a4e028e3"
+        },
+        {
+            "type": "file",
+            "name": "public/images/Audi_A7.jpg",
+            "size": 22845,
+            "hash": "0be3d40661fa783d038ce476eaf799f5a55549f082fb3cfb1719e9092a3d4744"
+        },
+        {
+            "type": "file",
+            "name": "public/images/Honda.jfif",
+            "size": 61774,
+            "hash": "23b8b272ac3570193f447d612439bd142da46ca71037e39807bce2f00cfa23ca"
+        },
+        {
+            "type": "file",
+            "name": "public/images/Reborn.jfif",
+            "size": 108266,
+            "hash": "bcfab85417c6c2b7a4350d172b6020ed4b4acea3470abdefb2b48cdc2d610882"
+        },
+        {
+            "type": "file",
+            "name": "public/images/add.png",
+            "size": 607,
+            "hash": "cf51d99f6c8fe72c02a6093b203a7542922067f965e879af9667efdae452c8a8"
+        },
+        {
+            "type": "file",
+            "name": "public/images/air-conditioner.png",
+            "size": 7248,
+            "hash": "a84808af41e9924bb318d026982d6b94e4efc153497d92b02ed13ff91a0d7551"
+        },
+        {
+            "type": "file",
+            "name": "public/images/bugati.jfif",
+            "size": 60727,
+            "hash": "23a83c6e53c4a88a96b5f30884ba2b155f51aa89aab1b5ad958ab2448db69d8f"
+        },
+        {
+            "type": "file",
+            "name": "public/images/company1.png",
+            "size": 190433,
+            "hash": "0f0f403d818fb6119cee79c289b2cf6c1aba82cf47aaaf35d029d443b2e28466"
+        },
+        {
+            "type": "file",
+            "name": "public/images/company2.webp",
+            "size": 69410,
+            "hash": "b4cdea25176dcf2f1258269552ca4e898c8b53b6b79a42f35eff429071148fd6"
+        },
+        {
+            "type": "file",
+            "name": "public/images/company3.jpg",
+            "size": 374091,
+            "hash": "5e09ba7199da0a536c29bc5d6413daea5c1fc553d174a8bc8cc2ee0c8099b657"
+        },
+        {
+            "type": "file",
+            "name": "public/images/company4.jpg",
+            "size": 1379129,
+            "hash": "a4c4e362c7585b3d6858622ee083c5750f20fa00260a7f156ed5501b92ccf796"
+        },
+        {
+            "type": "file",
+            "name": "public/images/company5.jpg",
+            "size": 214197,
+            "hash": "ed8cbb3e2f10d01c16e013cfca6c728868bb20c874622c7859a89b4a4e3dae2b"
+        },
+        {
+            "type": "file",
+            "name": "public/images/delete.png",
+            "size": 540,
+            "hash": "db49a520582d35f14cfc63f0baeb10dec43aa4d8551c10b6015c3740dd3c519c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/edit.png",
+            "size": 684,
+            "hash": "fdb7f0fc60d8d38e5858f15b112ab605500e5481ed2c3e90892e8d57d1100f87"
+        },
+        {
+            "type": "file",
+            "name": "public/images/exit.png",
+            "size": 778,
+            "hash": "61e03caff2010bbebbd14223adddc0ae19a6b5918fa35c21510900e138211bd0"
+        },
+        {
+            "type": "file",
+            "name": "public/images/farari.jfif",
+            "size": 50314,
+            "hash": "bee0cec584d9a53923ebb4dbbda505831561fa49fdb705200009dedbf1e32738"
+        },
+        {
+            "type": "file",
+            "name": "public/images/hero-2.webp",
+            "size": 99672,
+            "hash": "fb29280ae0dd2d2a779a85d629a3de21f04a0014650b43702363b8ab2be175a2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/home.png",
+            "size": 524,
+            "hash": "03788023fe2a28fccb508dd9fbe7d815736d6c8ae294c2ce296dfc28a1683e70"
+        },
+        {
+            "type": "file",
+            "name": "public/images/images.jpeg",
+            "size": 8678,
+            "hash": "dde4bd3df7a03beaa0e1c06d31d66e77a853f37a9122607f6c1d6946dfd75295"
+        },
+        {
+            "type": "file",
+            "name": "public/images/link.png",
+            "size": 645,
+            "hash": "5eb5b762aaa22159af696f7afc48091ad95e3024e3480ba2dfe8744ae7349b47"
+        },
+        {
+            "type": "file",
+            "name": "public/images/logo.png",
+            "size": 25351,
+            "hash": "13f2d2de4db7212088082e5a6402ae8d8bfdb8d12eca2c462e382b618c8f7794"
+        },
+        {
+            "type": "file",
+            "name": "public/images/ok.png",
+            "size": 640,
+            "hash": "5cd14805a6be0771b96551f76c2fb1d46432ab6eefb019bf1e9727b7e195ad22"
+        },
+        {
+            "type": "file",
+            "name": "public/images/photo-1554666869-04dafcdc7a48.jfif",
+            "size": 75579,
+            "hash": "950260135717dc5652f0810c43a2f623ca9e623cdf342f8e372cb208f021463f"
+        },
+        {
+            "type": "file",
+            "name": "public/images/photo-1575090536203-2a6193126514.jfif",
+            "size": 56427,
+            "hash": "abe1bfd0e3104d28406527c42e0815975db4a77d0c28203292144e42ae28f21a"
+        },
+        {
+            "type": "file",
+            "name": "public/images/profile 1.jpg",
+            "size": 81669,
+            "hash": "bec563e8430288802b734e7dd485a47f1bd65f72a8a03a688f45ce8320057572"
+        },
+        {
+            "type": "file",
+            "name": "public/images/profile.jpg",
+            "size": 388333,
+            "hash": "659824e54f2d34de26c002e0178a2b4285ced7083973d58af27cfba67d9eb932"
+        },
+        {
+            "type": "file",
+            "name": "public/images/recycle.png",
+            "size": 836,
+            "hash": "cf2be0b366f0eb3facfe8386f2cb230811b4baf3e87e61c46247f3ebe4990a6a"
+        },
+        {
+            "type": "file",
+            "name": "public/images/refresh.png",
+            "size": 830,
+            "hash": "6f23f5a97fef471484b29e8377c0cdb4da82aff8d4b5c13316e894c7a608ba0c"
+        },
+        {
+            "type": "file",
+            "name": "public/images/return.png",
+            "size": 619,
+            "hash": "6cdb624a8c3084477929da07fac4f769dfe5698573cc83472e296b204da2a6e2"
+        },
+        {
+            "type": "file",
+            "name": "public/images/savereturn.png",
+            "size": 3844,
+            "hash": "cb3ca15c5aaf697d746ea34987cbe7902a350b3fdf1ecd02792c041f36936270"
+        },
+        {
+            "type": "file",
+            "name": "public/images/sort_edit.png",
+            "size": 650,
+            "hash": "038b73905bb99eecd91f54d54aded0682cc2caa688e515240ee3528348c91a97"
+        },
+        {
+            "type": "file",
+            "name": "public/images/trash.png",
+            "size": 402,
+            "hash": "cfbaab338cc9fe23d88d3bf2689cac4f8177dc16b28fbaf5377f30f38f45ffd4"
+        },
+        {
+            "type": "file",
+            "name": "public/images/view.png",
+            "size": 590,
+            "hash": "2b0ec1f10cb30e84b7cd0cdc7f4cdab45c692c4567b8e6524b5740bb8c12cf78"
+        },
+        {
+            "type": "file",
+            "name": "resources/css/app.css",
+            "size": 24314,
+            "hash": "bd6a436dc660907d6b39bad9617f2da1cd7f7fab8279edff263995e428eb794a"
+        },
+        {
+            "type": "file",
+            "name": "resources/js/app.js",
+            "size": 22,
+            "hash": "cf6dab196c721f6911ff99cc4f910897f978599a2d289971a316a5fc33091f94"
+        },
+        {
+            "type": "file",
+            "name": "resources/js/bootstrap.js",
+            "size": 127,
+            "hash": "6fd9fc82e68fa915a882f4e227b9faacbe7bfd66cb953c628840e83bda6b72f4"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/admin"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/auth"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/banner"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/booking"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/car-categories"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/car-features"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/cars"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/cms_groups"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/cms_infos"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/cms_menu"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/cms_uploads"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/company.blade.php",
+            "size": 6167,
+            "hash": "a57e891dcd1f17d7279e333cb55fee08543cc7cdf112264103055adb70cdf33a"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/components"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/contact.blade.php",
+            "size": 8359,
+            "hash": "fc7f0cc86240c88d2e6c904573badd810d35e85fd94b36a7ec9c660f100ee721"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/contact_form"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/discount"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/emails"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/home.blade.php",
+            "size": 27915,
+            "hash": "c8fbc2f4d485fdcff287bb0e5a816b6a4a4dee3d53538ca3a20245969b05177a"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/layouts"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/location"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/message.blade.php",
+            "size": 1568,
+            "hash": "0580b80dbf5051240639d7b7a39f7d1c3460b27080c8b38e829bb4e384ea281b"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/seasons"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/welcome.blade.php",
+            "size": 41424,
+            "hash": "5fbfd8447b385e39fd91af361d15d836c8ba474d11701461c0f447ee49fdbeba"
+        },
+        {
+            "type": "folder",
+            "name": "storage/app/private"
+        },
+        {
+            "type": "folder",
+            "name": "storage/app/public"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/cache"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/sessions"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/testing"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/views"
+        },
+        {
+            "type": "file",
+            "name": "tests/Feature/ExampleTest.php",
+            "size": 129,
+            "hash": "bc0ee036fceec475a1430f297305229e94d6a75817adf86bb7b464724ba63f08"
+        },
+        {
+            "type": "file",
+            "name": "tests/Unit/ExampleTest.php",
+            "size": 81,
+            "hash": "d86e67e8dbb5e66fa3f63b8eaaf98529bf11786e3345e76dc2e1e1635e20ea56"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/AccountController.php",
+            "size": 6218,
+            "hash": "1c5154fddb4fd30d5580b92a86e6be6e60c66ddd07333f2235ca2c70304bc8f9"
+        },
+        {
+            "type": "folder",
+            "name": "app/Http/Controllers/Admin"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/BannerController.php",
+            "size": 7280,
+            "hash": "8e8480861d6646d5c252cb51be5fcdaab4375fe32b52342e2ad0515d215a26cb"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CarCategoryController.php",
+            "size": 3114,
+            "hash": "51279fe26d71a60a7bb75a5c950245bd2f6b82405d7a861ee4b09ddbe04c8880"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CarController.php",
+            "size": 14088,
+            "hash": "4f62c3c553df41aaa94475a29b731cbd64700d8768364d6f32b50f1f5668e140"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CmsInfoController.php",
+            "size": 11244,
+            "hash": "7207286f5d40b25e9381c819328009f9bf43657a00d79320e796c4ca981f3d6d"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CmsGroupsController.php",
+            "size": 4095,
+            "hash": "ebd01c3f53a73ab0ec9f678c456dd1b3a317c64596c31a67ef032faca2c176ec"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CmsMenuController.php",
+            "size": 6827,
+            "hash": "a6e629d23016af82b57dd796d734532bb313262ab46b0f455260918c09e2182c"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/CmsUploadsController.php",
+            "size": 1652,
+            "hash": "286980923632e5ee15a731afce75c719b87fedbf67b77afe759d6e353b9cb197"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ContactController.php",
+            "size": 2288,
+            "hash": "473c857c0619288e6e44aa0f384b432c3b10683f864ee301f6bd0c64608af77c"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/Controller.php",
+            "size": 77,
+            "hash": "25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/DiscountController.php",
+            "size": 2624,
+            "hash": "c731cb3fe20d4c5fe470730833e4003c41a1ccbb5368bfd0598c519417f7b482"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/FeaturesController.php",
+            "size": 3814,
+            "hash": "e05eb59de00ac517c7ec4efffceffcd81881e5846fd4c67d57fc4597ecd1def9"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/LocationController.php",
+            "size": 3786,
+            "hash": "c5afe98f42acd762a8a5f037951bf7bf6a43f69d51c0aa1b6899a2159c25b06d"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/HomeController.php",
+            "size": 477,
+            "hash": "850c81c96aa239afa67589879a5af6bd16aa7ae7f056e2eea1f43c5b722a4177"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/ReservationController.php",
+            "size": 962,
+            "hash": "1adfd5fb3c4d6654a1af7da6de03e8cce85c3fc51dc959925ed4c263458a4d68"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/SeasonController.php",
+            "size": 3571,
+            "hash": "9d91e1098eadf40e70298865c15549d2e31775ffc486532ba49b322d4d0fa28e"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Middleware/AutoLogout.php",
+            "size": 999,
+            "hash": "0bf3888b7aacd0a94626b3d6894a340cefa6e07ee98876abe86b8fe7f50b2dfc"
+        },
+        {
+            "type": "file",
+            "name": "app/View/Components/navigation.php",
+            "size": 1642,
+            "hash": "8c0b791ad97e4536aa88f518d99f260eb24e1f1e20bded9003dd9fd3cfd86467"
+        },
+        {
+            "type": "folder",
+            "name": "resources/views/admin/settings"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/adduser.blade.php",
+            "size": 7738,
+            "hash": "0259ee706c7616664a294bf14737bd4ebd51e12bf37f3252fa28766b5c9e0dc2"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/edituser.blade.php",
+            "size": 7452,
+            "hash": "16c19ff8890814a8ba4e575e2306e526bc29ef8f83c22f4638fbadd2ad970daf"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/login.blade.php",
+            "size": 1875,
+            "hash": "553272c98758339ee9cea427586f3cd5dd1d4509f6d70f93221a2dfc401e372c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/auth/users.blade.php",
+            "size": 12598,
+            "hash": "0df6e057be1e05400b8a1fd3c4ee8e905eeb91c6729d23a6c1d4a388cb9f731c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/banner/create.blade.php",
+            "size": 4846,
+            "hash": "8a38bf17c86deeea91e2f6ca936a4b5d841494f3b696ec5928adcfaf26d103be"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/banner/edit.blade.php",
+            "size": 6757,
+            "hash": "e7deaf76f3667418fbb1a6fe2c2ee32540d7b39d2a020d38e444fd28e64312dd"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/banner/index.blade.php",
+            "size": 9597,
+            "hash": "b5c99bf960250e1c453da7c2164c409267545888e538b5f6b0a3b507408c546b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-categories/create.blade.php",
+            "size": 5487,
+            "hash": "eccc282b63505ae42a23b01789300f52a52672a239b79d6643c59ac22261dd5e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/booking/booking.blade.php",
+            "size": 11436,
+            "hash": "d745c800efc1e880f7308eaba42b22ca77fb6aac72416c250ebef5195f8ec6af"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-categories/edit.blade.php",
+            "size": 4278,
+            "hash": "112de1923fccd30bb260638f19fd4e4390ace18e0ae43f4018570be79ba44716"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-categories/index.blade.php",
+            "size": 6973,
+            "hash": "f8c2d989b4c660828a50799ecf68b8c8b6adc633bac9b8196aa4203719aad7c5"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-features/create.blade.php",
+            "size": 5229,
+            "hash": "0815ee72aa149612d66219ccadd7f70a619f0244c203b8964bd7228b1476be16"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-features/edit.blade.php",
+            "size": 6076,
+            "hash": "2fea4a4d4d811f93ad7cbff7dc522a6ac1de4c0b8a4511428d0655594756be81"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cars/create.blade.php",
+            "size": 26049,
+            "hash": "894a34407d061b21125544c799dde4a8c3f58db32b7295f34295d8f3e336844b"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/car-features/index.blade.php",
+            "size": 9151,
+            "hash": "078658a7aa3b17aab9d7245a6ca024e5650344bea64bd2c4ff37da56b3c58883"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cars/edit.blade.php",
+            "size": 30722,
+            "hash": "db93aa654e10774f19fe8bbd94b863cf77ac19e0f2b1839a12e97754d6e4c073"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cars/index.blade.php",
+            "size": 9982,
+            "hash": "ffcd0957a86e16418945692acc72baf14a510e039e0573b2408125fbee1824cf"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_groups/create.blade.php",
+            "size": 7467,
+            "hash": "08a3c373e0415de8a9ccf402b5b7f84ccf72d8542c80cf7fb467f738f4c56caa"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cars/pricelist.blade.php",
+            "size": 8405,
+            "hash": "712befbdbc3a18d77f01d7c8d786d25cc44b0cdcb5154d0fe2dcd28ca5e7db5c"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_groups/edit.blade.php",
+            "size": 7903,
+            "hash": "88ccfab3340c955a208def5896cb6f2a99980df71d47fc3c1279e942bb8ba908"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_groups/index.blade.php",
+            "size": 6206,
+            "hash": "17d9de7fea8734fbaef00fe57094614f5fc9809d2054d8414d8dac0ebe3c0ac4"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_infos/create.blade.php",
+            "size": 12834,
+            "hash": "f3b40d35742210cbd58562c27d92a20ce658e4dc7bc4b104d60ec2bd66f6ca9e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_infos/edit.blade.php",
+            "size": 21674,
+            "hash": "1fe1d8482ef3158f2c2da0c9a8c062c54617ba66ede5cc2a9a7206a24e6abc66"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_infos/index.blade.php",
+            "size": 10299,
+            "hash": "564bfccec253971141cae82671c6e86d947908ef460c0bd2e32caa6310c099e9"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_menu/create.blade.php",
+            "size": 7583,
+            "hash": "59295badd83107f56bf26ad7382afd4c32fd0755f99dcdf6e3f67038a0664833"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_menu/index.blade.php",
+            "size": 11061,
+            "hash": "70f1ba6d281dfc82ed1d78dcd191bd40dd2a94c79d702b2045e53f7bca14c09f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_menu/edit.blade.php",
+            "size": 6458,
+            "hash": "a8a2db7c3c4d93456257e9be18540d888bf9a9fc8e3ded995f2b7c1de7e75544"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_uploads/edit.blade.php",
+            "size": 1943,
+            "hash": "898a33cb087cf659525defce6f447bcf2e632deb7734e460365454a37fa657f2"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/cms_uploads/index.blade.php",
+            "size": 13763,
+            "hash": "113d9bead3305509a74179b71c3325ce585314af37ce5a00864366ef0aed1a72"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/contact_form/index.blade.php",
+            "size": 9178,
+            "hash": "8f60348a666c0d1185d1f908c915b3402172d85d9d76977d44e90b73436567cd"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/components/navigation.blade.php",
+            "size": 2425,
+            "hash": "670ae97be076f934bc3b6e7446449cca3e6ad7fc4d818e3b879ae7d7a6487347"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/contact_form/view.blade.php",
+            "size": 5941,
+            "hash": "e7f1c184dd173edfca007ac1240365fd70187f6446f00d42567d95bd8da36526"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/discount/create.blade.php",
+            "size": 2719,
+            "hash": "247531e9feb3626ef5c18acf9e951768bb5e4695e8d7083011d64f9bc8da70d8"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/discount/edit.blade.php",
+            "size": 3079,
+            "hash": "62c65e0ca1cc5a3c798182a552ad1f7eaaffd5f9f67f2855267a5ea7e57ab06f"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/discount/index.blade.php",
+            "size": 10486,
+            "hash": "30683a6839897edfeaff9cdddaff76bf0708fc619d7dc7a31cceb1fd175c0b5d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/emails/verify_user.blade.php",
+            "size": 3109,
+            "hash": "9833ffcb3e0e4ae3fa2356074d643db1aeb3b71389cb2137a2034c922c43d9a3"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/adminmenu.blade.php",
+            "size": 10385,
+            "hash": "229a347459ff7ad803b32c2c15f4c3ad78914eafb3498eba848fff0ce021de57"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/location/create.blade.php",
+            "size": 5573,
+            "hash": "a19a60849a09bf275f3731425b16c9f83ded9660c6e68618f7170be65c268e41"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/layouts/app.blade.php",
+            "size": 22734,
+            "hash": "7f6fd3a8e69e5ac1e6f783705c3752eb9f6567557e48c1b8ce4ea1c693458790"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/location/index.blade.php",
+            "size": 11499,
+            "hash": "46dd82d84cb226959847492bb2acfd0f48465db3ca687e848f2ee16066806c09"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/location/edit.blade.php",
+            "size": 5732,
+            "hash": "a03d4d7cfb52012e57485c956871e5077fe7a19a0c30ff4f7f0ba2a6c2a329fc"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/seasons/edit.blade.php",
+            "size": 8991,
+            "hash": "883e9ae22ea0604c3a9bc07bc408d085238a5045c0d5118f4dd12ff4b20a12da"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/seasons/create.blade.php",
+            "size": 9198,
+            "hash": "af6b21d7715a8a1feebcc6a795e36187c4b0c810fe2f5284f1a814f186f5405d"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/seasons/index.blade.php",
+            "size": 5967,
+            "hash": "e293c67bcbc98dbc08f7f5728678bae584ccc1e0f46d4b04fda2af5c84131b71"
+        },
+        {
+            "type": "folder",
+            "name": "storage/framework/cache/data"
+        },
+        {
+            "type": "file",
+            "name": "app/Http/Controllers/Admin/SettingController.php",
+            "size": 2057,
+            "hash": "ba375601f03c348838e1affc3890ddb4c4c432c9385abcc491192025e3245b69"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/application.blade.php",
+            "size": 11029,
+            "hash": "316000ff2d7493500270352f7dc7f6456d71eb686094e9d8005174d7b8279a16"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/cardlink.blade.php",
+            "size": 4497,
+            "hash": "f5e75c97312d8cbbb2091348e242a42bac9a651f4bd97c93bd2dbe3fdea24823"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/functions.blade.php",
+            "size": 7158,
+            "hash": "19a8f4c837feff510f02991b6ed6222b61239a8176624011aa20256a5943405e"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/general_el.blade.php",
+            "size": 13885,
+            "hash": "ca2d21fe3caaa8a4674d6d6d5b83cf000f8f2cfeb3fa5c694fbd11066afee865"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/general_en.blade.php",
+            "size": 4540,
+            "hash": "46df22a420f2f445c054a609c45aa3919eaf3c9150b81102ce5e81bf9a80bbf5"
+        },
+        {
+            "type": "file",
+            "name": "resources/views/admin/settings/googlemap.blade.php",
+            "size": 4609,
+            "hash": "7f8a4bd8d024c205b4cd7df68b9c49b765bf37cdeeecacc1167415fd970361d0"
+        }
+    ]
+}
