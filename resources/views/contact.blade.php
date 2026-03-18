@@ -146,7 +146,7 @@
                     }
                 </style>
                 <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
-                <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCzLVwkGttPPx4jBYc-hMu-txDxP584W30"></script>
+                <script src="https://maps.googleapis.com/maps/api/js?key={Google API key}"></script>
                 
                  <div class="mt-4" id="map"></div>
 
